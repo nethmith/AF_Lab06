@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #fdfdfd; margin: 0; padding: 0; }
+        header { background: #3b5998; color: white; padding: 15px 20px; text-align: center; }
+        .container { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+        .post { border: 1px solid #ddd; background: white; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+        .post img { max-width: 100%; border-radius: 5px; margin-top: 10px; }
+        .post-author { color: #555; font-size: 0.9em; }
+        .pagination { display: flex; justify-content: center; margin-top: 20px; }
+        .pagination a { margin: 0 5px; padding: 8px 15px; text-decoration: none; background: #3b5998; color: white; border-radius: 3px; }
+        .pagination span { padding: 8px 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{{title}}</h1>
+    </header>
+    <div class="container">
+        {{{body}}}
+    </div>
+</body>
+</html>
